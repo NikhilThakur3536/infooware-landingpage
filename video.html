@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infooware Agents: 40 second video</title>
+<style>
+:root{--ink:#0d2621;--cream:#f6efe2;--paper:#fffaf0;--saffron:#ffab2e;--coral:#ee6f52;--mint:#9fe3c3;
+--serif:"Iowan Old Style",Palatino,Georgia,serif;--sans:"Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#06140f;color:var(--ink);font-family:var(--sans);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:12px}
+#frame{width:min(100%,1280px,calc((100vh - 90px)*16/9));aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:14px;background:var(--cream)}
+#stage{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0}
+.scene{position:absolute;inset:0;padding:70px 90px;display:flex;flex-direction:column;justify-content:center;background:var(--cream);opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.scene.on{opacity:1;visibility:visible}
+.dark{background:var(--ink);color:var(--cream)}.warm{background:var(--paper)}.sun{background:var(--coral)}
+h1{font:700 92px/1.05 var(--serif);letter-spacing:-.02em}
+h2{font:700 62px/1.1 var(--serif);margin-bottom:36px}
+em{color:var(--coral);font-style:italic}.dark em{color:var(--saffron)}
+p{font-size:28px;line-height:1.45}
+[data-at]{opacity:0;transform:translateY(28px);transition:opacity .5s,transform .5s}
+[data-at].in{opacity:1;transform:none}
+.row{display:flex;gap:26px}
+.box{flex:1;border:3px solid var(--ink);border-radius:26px;padding:32px;background:var(--paper);box-shadow:8px 8px 0 var(--ink);color:var(--ink)}
+.box h3{font:700 36px/1.15 var(--serif);margin-bottom:12px}.box p{font-size:23px}
+.mint{background:var(--mint)}.saffron{background:var(--saffron)}.ink{background:var(--ink);color:var(--cream)}
+.split{display:grid;grid-template-columns:1fr 470px;gap:60px;align-items:center}
+.phone{height:580px;border:10px solid var(--ink);border-radius:44px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column}
+.top{background:var(--ink);color:var(--cream);padding:18px 24px;font-weight:600;font-size:21px}
+.chat{flex:1;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;gap:14px}
+.msg{max-width:85%;padding:14px 18px;border-radius:22px;font-size:21px;background:#fff;border:1px solid #e3d8c2;align-self:flex-start}
+.me{align-self:flex-end;background:#d6f5e4;border-color:#d6f5e4}
+.pills{display:flex;flex-wrap:wrap;gap:20px}
+.pill{border:3px solid var(--ink);border-radius:999px;padding:16px 30px;background:var(--paper);font:700 30px var(--serif)}
+.pill small{font:600 16px var(--sans);display:block;color:#5d6f69}
+.cta{display:inline-block;align-self:flex-start;margin-top:38px;border:3px solid var(--ink);border-radius:999px;padding:18px 42px;background:var(--saffron);font-weight:700;font-size:30px;text-decoration:none;color:var(--ink)}
+.controls{width:min(100%,1280px);display:flex;gap:12px;align-items:center;color:var(--cream);font-size:14px}
+.controls button{font:600 14px var(--sans);border:1px solid var(--cream);background:transparent;color:var(--cream);border-radius:999px;padding:7px 16px;cursor:pointer;min-width:84px}
+input[type=range]{flex:1;accent-color:var(--saffron)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="frame"><div id="stage">
+
+<section class="scene" data-len="5">
+  <p data-at="0.2">Infooware <em>Agents</em></p>
+  <h1 data-at="0.7">Get agents for your<br>business now.</h1>
+  <h1 data-at="1.9" style="font-size:66px;margin-top:18px"><em>Focused on your goals, every day.</em></h1>
+</section>
+
+<section class="scene warm" data-len="8">
+  <div class="split">
+    <div><h2 data-at="0.2">You ask.<br>It checks.<br><em>It’s done.</em></h2><p data-at="0.8">On WhatsApp or your website, in your own words.</p></div>
+    <div class="phone"><div class="top">Your business agent</div><div class="chat">
+      <div class="msg me" data-at="1.0">the kitchen tap is leaking</div>
+      <div class="msg" data-at="2.2">🔧 Plumbing request for unit 204. How urgent?</div>
+      <div class="msg me" data-at="3.4">today</div>
+      <div class="msg" data-at="4.4">Raise it now? ✅ Yes &nbsp; ❌ No</div>
+      <div class="msg me" data-at="5.5">yes</div>
+      <div class="msg" data-at="6.3">✅ Done. The building team can see it.</div>
+    </div></div>
+  </div>
+</section>
+
+<section class="scene" data-len="7">
+  <h2 data-at="0.2">How can we <em>help you?</em></h2>
+  <div class="row">
+    <div class="box mint" data-at="0.8"><h3>Ready-to-use agentic solutions</h3><p>Pick the agent that matches your daily work.</p></div>
+    <div class="box saffron" data-at="1.8"><h3>Work with us</h3><p>Technology tailored to your business.</p></div>
+    <div class="box ink" data-at="2.8"><h3>Partner with us</h3><p>Software companies, solution providers and distributors.</p></div>
+  </div>
+</section>
+
+<section class="scene warm" data-len="7">
+  <h2 data-at="0.2">An agent for every desk, <em>one chat.</em></h2>
+  <div class="pills">
+    <div class="pill" data-at="0.7">Real estate<small>Early access</small></div>
+    <div class="pill" data-at="1.1">CRM<small>Early access</small></div>
+    <div class="pill" data-at="1.5">WhatsApp<small>Early access</small></div>
+    <div class="pill" data-at="2.1">POS<small>Coming soon</small></div>
+    <div class="pill" data-at="2.5">Accounting<small>Coming soon</small></div>
+    <div class="pill" data-at="2.9">Payroll and HR<small>Coming soon</small></div>
+    <div class="pill" data-at="3.3">Construction<small>Coming soon</small></div>
+  </div>
+</section>
+
+<section class="scene dark" data-len="5">
+  <h2 data-at="0.2">Helpful, <em>not reckless.</em></h2>
+  <p data-at="0.8">Roles decide who can do what.</p>
+  <p data-at="1.6">Changes are confirmed first.</p>
+  <p data-at="2.4">Your team can take over any chat.</p>
+</section>
+
+<section class="scene" data-len="4">
+  <h2 data-at="0.2">Also available <em>offline.</em></h2>
+  <div class="row">
+    <div class="box" data-at="0.7"><h3>Offline POS</h3><p>Billing at the counter, without needing an internet connection.</p></div>
+    <div class="box" data-at="1.3"><h3>Offline accounting</h3><p>Keep your books on your own computer.</p></div>
+  </div>
+</section>
+
+<section class="scene sun" data-len="5">
+  <h1 data-at="0.2">Show us your<br>busiest task.</h1>
+  <p data-at="1.0" style="margin-top:22px">We’ll show your agent doing it.</p>
+  <a class="cta" data-at="1.6" href="index.html#demo">Book a demo</a>
+</section>
+
+</div></div>
+
+<div class="controls">
+  <button id="play" type="button">Pause</button>
+  <input id="seek" type="range" min="0" step="0.1" value="0" aria-label="Position in video">
+  <span id="time"></span>
+  <button id="full" type="button">Full screen</button>
+</div>
+
+<script>
+const scenes = [...document.querySelectorAll(".scene")], frame = document.getElementById("frame"), stage = document.getElementById("stage");
+const play = document.getElementById("play"), seek = document.getElementById("seek"), time = document.getElementById("time");
+const starts = []; let total = 0;
+scenes.forEach(s => { starts.push(total); total += +s.dataset.len; });
+seek.max = total;
+let t = 0, playing = true, last = null;
+
+function draw() {
+  let n = starts.length - 1;
+  while (t < starts[n]) n--;
+  scenes.forEach((s, i) => {
+    s.classList.toggle("on", i === n);
+    s.querySelectorAll("[data-at]").forEach(el => el.classList.toggle("in", i < n || (i === n && t - starts[n] >= +el.dataset.at)));
+  });
+  seek.value = t;
+  time.textContent = `${Math.floor(t)}s / ${total}s`;
+  play.textContent = playing ? "Pause" : t >= total ? "Replay" : "Play";
+}
+function tick(now) {
+  if (playing && last !== null) { t = Math.min(total, t + (now - last) / 1000); if (t >= total) playing = false; draw(); }
+  last = now;
+  requestAnimationFrame(tick);
+}
+play.onclick = () => { if (t >= total) t = 0; playing = !playing; draw(); };
+seek.oninput = () => { t = +seek.value; draw(); };
+document.getElementById("full").onclick = () => document.documentElement.requestFullscreen?.();
+document.onkeydown = e => { if (e.code === "Space" && e.target === document.body) { e.preventDefault(); play.click(); } };
+new ResizeObserver(() => stage.style.transform = `scale(${frame.clientWidth / 1280})`).observe(frame);
+draw();
+requestAnimationFrame(tick);
+</script>
+</body>
+</html>

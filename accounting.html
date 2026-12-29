@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accounting agent | Infooware Agents</title>
+<meta name="description" content="Planned for owners and accountants who need answers from the books without waiting for a report.">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header><nav class="wrap"><a class="logo" href="index.html">Infooware <b>Agents</b></a><div class="links"><a href="solutions.html">Solutions</a><a href="work-with-us.html">Work with us</a><a href="partner-with-us.html">Partner with us</a><a class="btn" href="#demo">Get started</a></div></nav><div class="wrap hero"><div><span class="eyebrow">Accounting · Coming soon</span><h1>An accounts agent<em>for invoices and dues.</em></h1><p class="lead">Planned for owners and accountants who need answers from the books without waiting for a report.</p><div class="cta"><a class="btn" href="#demo">Join the waiting list</a><a class="btn ghost" href="#goals">See the daily goals</a></div></div><div class="stage"><div class="phone"><div class="top"><span class="dot"></span>Your Accounting agent</div><div id="chat"></div></div><p class="fine" style="text-align:center;margin-top:16px">Example conversation.</p></div></div></header>
+<main><section id="goals"><div class="wrap"><h2 class="reveal">Focused on your <em>daily goals.</em></h2><p class="sub reveal">What this agent is being designed to do. It is not available yet.</p><ul class="plain"><li class="reveal"><h3>Get paid</h3><p>See overdue invoices and remind customers.</p></li><li class="reveal"><h3>Record spending</h3><p>Capture an expense when it happens.</p></li><li class="reveal"><h3>See cash clearly</h3><p>Ask for dues and balances in plain words.</p></li><li class="reveal"><h3>Stay controlled</h3><p>Keep postings and payments behind approval.</p></li></ul></div></section>
+<section class="how"><div class="wrap"><h2 class="reveal">Ask it <em>your way.</em></h2><p class="sub reveal">For business owners, accountants, finance managers.</p><div class="says"><span>“Which invoices are overdue?”</span><span>“Record this expense”</span><span>“What do we owe this month?”</span><span>“Send a statement to this customer”</span></div></div></section>
+<section class="safe tight"><div class="wrap"><h2 class="reveal">Helpful, <em>not reckless.</em></h2><div class="rules"><div class="reveal"><h3>Roles decide</h3><p>Each person sees and does only what their role allows.</p></div><div class="reveal"><h3>Confirm first</h3><p>Changes are shown to you before they happen.</p></div><div class="reveal"><h3>People can take over</h3><p>Your staff can reply in the same conversation.</p></div><div class="reveal"><h3>Your data stays yours</h3><p>The agent works through your system’s API.</p></div></div></div></section>
+<section class="tight"><div class="wrap"><h2 class="reveal">More <em>agents.</em></h2><div class="others"><a href="real-estate.html">Real estate</a><a href="crm.html">CRM</a><a href="whatsapp.html">WhatsApp</a><a href="pos.html">POS</a><a href="payroll.html">Payroll and HR</a><a href="construction.html">Construction</a></div></div></section>
+<section class="paths"><div class="wrap"><h2 class="reveal">How can we <em>help you?</em></h2><p class="sub reveal">Three ways to get started.</p><div class="three"><a class="path two reveal" href="work-with-us.html"><span class="tag">Work with us</span><h3>Technology built around your business</h3><p>We study how you work and tailor agents, software and integrations to it.</p><b>Work with us →</b></a><a class="path three-c reveal" href="partner-with-us.html"><span class="tag">Partner with us</span><h3>Grow with us</h3><p>For software companies, solution providers and distributors who want to work together.</p><b>Become a partner →</b></a></div></div></section>
+<section class="final" id="demo"><div class="sun" aria-hidden="true"></div><div class="wrap split"><div><h2>Put a Accounting agent to work.</h2><p style="font-size:18px;margin-top:10px">Tell us the daily goal that matters most to you.</p></div>
+<form id="lead" data-ask="I am interested in"><label>Your name<input name="name" required autocomplete="name"></label><label>Business<input name="business" required autocomplete="organization"></label><label>I’m interested in<select name="topic"><option>Real estate</option><option>CRM</option><option>WhatsApp</option><option>POS</option><option selected>Accounting</option><option>Payroll and HR</option><option>Construction</option><option>Something else</option></select></label><button class="btn" type="submit">Talk to us on WhatsApp</button><p id="note" role="status"></p></form></div></section></main>
+<footer><div class="wrap"><a href="real-estate.html">Real estate</a><a href="crm.html">CRM</a><a href="whatsapp.html">WhatsApp</a><a href="pos.html">POS</a><a href="accounting.html">Accounting</a><a href="payroll.html">Payroll and HR</a><a href="construction.html">Construction</a><p><a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="work-with-us.html">Work with us</a><a href="partner-with-us.html">Partner with us</a></p><p>© <span id="yr"></span> Infooware</p></div></footer>
+<a class="btn sticky off" href="#demo">Get started</a>
+<script src="assets/site.js"></script>
+<script>
+{const chat = document.getElementById("chat");
+[["me", "which invoices are overdue?"], ["bot", "Here are the overdue invoices.\nSend reminders?", ["Remind all", "Not now"]], ["me", "remind all"], ["bot", "Please confirm before I send.", ["✅ Yes", "❌ No"]]].forEach(([who, text, chips]) => { const d = document.createElement("div"); d.className = "msg " + who; d.textContent = text;
+  if (chips) { d.append(document.createElement("br")); chips.forEach(c => { const s = document.createElement("span"); s.className = "chip"; s.textContent = c; d.append(s); }); }
+  chat.append(d); });}
+</script>
+</body>
+</html>
