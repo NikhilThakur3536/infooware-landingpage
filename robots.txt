@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://infooware-landingpage.vercel.app/sitemap.xml

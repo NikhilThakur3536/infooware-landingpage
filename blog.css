@@ -1,0 +1,44 @@
+/* blog graphics and animation */
+.art{display:block;width:100%;height:auto;font-family:inherit}
+.art *{transform-box:fill-box;transform-origin:center}
+.hero-art{margin:0 0 30px;border:3px solid var(--ink);border-radius:24px;overflow:hidden;box-shadow:8px 8px 0 var(--ink)}
+.art .bob{animation:bob 4s ease-in-out infinite}
+.art .late{animation-delay:-2s}
+.art .spin{animation:spin 9s linear infinite}
+.art .dash{stroke-dasharray:8 10;animation:dash 1.4s linear infinite}
+.art .pulse{animation:pulse 2.2s ease-in-out infinite}
+.art .blink{animation:blink 1.8s ease-in-out infinite}
+.art .press{animation:press 2s ease-in-out infinite}
+.art .tick{animation:tick 5s ease-out infinite both}
+.art .arrow{animation:arrow 3s ease-out infinite}
+.art .travel{animation:travel 2.7s ease-in-out infinite both}
+.art .long{animation:travel-long 3.3s linear infinite both}
+.art .print{animation:print 3s ease-out infinite}
+.art .stamp{animation:stamp 3.5s cubic-bezier(.3,1.6,.5,1) infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes dash{to{stroke-dashoffset:-36}}
+@keyframes pulse{50%{transform:scale(1.14)}}
+@keyframes blink{50%{opacity:.3}}
+@keyframes press{50%{transform:translateY(4px) scale(.95)}}
+@keyframes tick{0%{opacity:0;transform:scale(.2)}12%,88%{opacity:1;transform:scale(1)}100%{opacity:0}}
+@keyframes arrow{0%{transform:translate(70px,-52px);opacity:0}25%,90%{transform:translate(0,0);opacity:1}100%{opacity:0}}
+@keyframes travel{0%{transform:translateX(0);opacity:0}20%{opacity:1}80%{opacity:1}100%{transform:translateX(110px);opacity:0}}
+@keyframes travel-long{0%{transform:translateX(0);opacity:0}10%,90%{opacity:1}100%{transform:translateX(150px);opacity:0}}
+@keyframes print{0%{transform:translateY(34px);opacity:0}35%,85%{transform:translateY(0);opacity:1}100%{opacity:0}}
+@keyframes stamp{0%{transform:scale(0);opacity:0}30%,88%{transform:scale(1);opacity:1}100%{opacity:0}}
+
+.posts li{position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.posts li .art{border:2px solid var(--ink);border-radius:14px;margin-bottom:16px}
+.posts li:hover,.posts li:focus-within{transform:translateY(-6px);box-shadow:8px 8px 0 var(--ink)}
+.posts h3 a::after{content:"";position:absolute;inset:0}
+.posts .more{display:inline-block;margin-top:12px;font-weight:700;color:var(--ink);transition:transform .25s}
+.posts li:hover .more{transform:translateX(8px)}
+
+.article .flow{list-style:none;padding:0;margin:30px 0 6px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.article .flow li{margin:0;border:2px solid var(--ink);border-radius:16px;padding:14px;background:var(--paper);font-size:15px;font-weight:700;line-height:1.3;animation:glow 6s calc(var(--i)*1.5s) infinite}
+.flow b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--cream);margin-bottom:10px}
+@keyframes glow{0%,25%,100%{background:var(--paper);transform:none}8%,18%{background:var(--saffron);transform:translateY(-6px)}}
+@media(max-width:700px){.article .flow{grid-template-columns:repeat(2,1fr)}.hero-art{box-shadow:5px 5px 0 var(--ink)}}
+
+.readbar{position:fixed;left:0;top:0;height:5px;width:100%;background:var(--coral);transform-origin:left;transform:scaleX(0);z-index:50}
